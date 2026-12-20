@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AmiIptvPlayer.Domain/AmiIptvPlayer.Domain.csproj" />
+    <Project Path="src/AmiIptvPlayer.Application/AmiIptvPlayer.Application.csproj" />
+    <Project Path="src/AmiIptvPlayer.Infrastructure/AmiIptvPlayer.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AmiIptvPlayer.Core.UnitTests/AmiIptvPlayer.Core.UnitTests.csproj" />
+  </Folder>
+</Solution>

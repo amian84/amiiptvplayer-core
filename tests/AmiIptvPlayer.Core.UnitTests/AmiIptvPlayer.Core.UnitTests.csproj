@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AmiIptvPlayer.Core.UnitTests</AssemblyName>
+    <RootNamespace>AmiIptvPlayer.Core.UnitTests</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <OutputType>Exe</OutputType>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+    <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
+    <NoWarn>$(NoWarn);CA1707</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AmiIptvPlayer.Domain\AmiIptvPlayer.Domain.csproj" />
+    <ProjectReference Include="..\..\src\AmiIptvPlayer.Application\AmiIptvPlayer.Application.csproj" />
+    <ProjectReference Include="..\..\src\AmiIptvPlayer.Infrastructure\AmiIptvPlayer.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AwesomeAssertions" />
+    <PackageReference Include="Microsoft.Testing.Platform" />
+    <PackageReference Include="xunit.v3" />
+  </ItemGroup>
+</Project>
